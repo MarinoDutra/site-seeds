@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # Mantém as actions do CI atualizadas
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+
+  # Quando o projeto tiver package.json, descomente para atualizar as dependências do npm:
+  # - package-ecosystem: npm
+  #   directory: /
+  #   schedule:
+  #     interval: weekly
+  #   groups:
+  #     dependencias:
+  #       update-types: [minor, patch]
+  #   commit-message:
+  #     prefix: chore
+  #     include: scope

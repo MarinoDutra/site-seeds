@@ -1,0 +1,32 @@
+name: Problema no site
+description: Algo quebrado ou diferente do esperado
+labels: ["bug"]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como reproduzir
+      placeholder: |
+        1. Abra a página...
+        2. Clique em...
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que deveria acontecer
+  - type: input
+    id: ambiente
+    attributes:
+      label: Navegador e dispositivo
+      placeholder: Chrome no Android, Safari no iPhone...
+  - type: textarea
+    id: prints
+    attributes:
+      label: Prints ou vídeo

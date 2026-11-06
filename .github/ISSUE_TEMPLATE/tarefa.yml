@@ -1,0 +1,19 @@
+name: Tarefa ou melhoria
+description: Algo para construir ou melhorar no site
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que precisa ser feito
+      description: Descreva a tarefa. Se tiver uma referência visual, cole aqui.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Como saber que está pronto
+      description: Liste o que precisa funcionar para a tarefa ser considerada concluída.
+      placeholder: |
+        - [ ] Funciona no celular
+        - [ ] ...
