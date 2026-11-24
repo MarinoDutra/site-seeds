@@ -1,0 +1,26 @@
+# Docker Compose para o MySQL local da Seeds Tecnologia
+# Uso: docker compose up -d
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: seeds-mysql
+    restart: unless-stopped
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-seeds_root_2026}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-seeds_db}
+      MYSQL_USER: ${MYSQL_USER:-seeds_user}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-seeds_pass_2026}
+    volumes:
+      - seeds_mysql_data:/var/lib/mysql
+    # Configuração de charset para suportar caracteres especiais (acentos, emojis)
+    command: >
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+
+volumes:
+  seeds_mysql_data:
+    driver: local
+
