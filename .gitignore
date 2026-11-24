@@ -31,3 +31,8 @@ Thumbs.db
 *.njsproj
 *.sln
 *.sw?
+
+# Back-end e banco local
+backend/target/
+data/
+desktop.ini
