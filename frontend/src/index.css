@@ -1,0 +1,45 @@
+/* ==========================================================================
+   index.css — Integração das Fontes, Tailwind e Design System da Amiga
+   ========================================================================== */
+
+/* Importação do Design System fornecido */
+@import './styles/loader.css';
+@import './styles/style.css';
+
+/* Fonte Satoshi Carregada Localmente */
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Satoshi';
+  src: url('/fonts/Satoshi-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Utilitários do Tailwind */
+@tailwind utilities;
+
+/* Ajustes finos */
+html {
+  font-family: 'Satoshi', sans-serif;
+}
