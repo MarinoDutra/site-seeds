@@ -129,7 +129,7 @@ export default function MemberModal({ membro, onClose }) {
           {/* Biografia Técnica */}
           <p id="modalBio" className="modal-bio-text">
             {membro.bio ||
-              'Membro da Diretoria da Seeds Tecnologia, atuando no planejamento estratégico, excelência técnica e expansão da Empresa Júnior na Universidade Ceuma.'}
+              'Membro da Diretoria da Seeds Tecnologia, atuando no planejamento estratégico, excelência técnica e expansão da software house na Universidade Ceuma.'}
           </p>
 
           {/* Informações de Contato e Redes Sociais */}

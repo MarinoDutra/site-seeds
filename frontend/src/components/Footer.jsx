@@ -70,7 +70,7 @@ export default function Footer() {
       <div className="container">
         {/* Grid principal do rodapé */}
         <div className="footer-body">
-          {/* Coluna 1: Marca + Tagline + Badge EJ */}
+          {/* Coluna 1: Marca + Tagline + Badge */}
           <div className="footer-col-brand">
             <a href="#hero" className="brand-logo footer-logo inline-block" aria-label="SEEDS Início">
               <img
@@ -80,7 +80,7 @@ export default function Footer() {
               />
             </a>
             <p className="footer-tagline">
-              Empresa Júnior dos cursos de Engenharia de Computação, Engenharia de Software, ADS e Sistemas de Informação da Universidade Ceuma e software house do Oxygeni Hub.
+              Software house dos cursos de Engenharia de Computação, Engenharia de Software, ADS e Sistemas de Informação da Universidade Ceuma e do Oxygeni Hub.
             </p>
             <span className="footer-ej-badge self-start">
               ✦ Onde você planta o seu futuro tecnológico
@@ -153,7 +153,7 @@ export default function Footer() {
         {/* Barra inferior */}
         <div className="footer-bottom-bar">
           <span className="footer-copy">
-            © {new Date().getFullYear()} SEEDS Tecnologia — Empresa Júnior dos Cursos de TI da Universidade Ceuma. Todos os direitos reservados.
+            © {new Date().getFullYear()} SEEDS Tecnologia — Software house dos Cursos de TI da Universidade Ceuma. Todos os direitos reservados.
           </span>
           {/* TODO: mostrar o CNPJ real da Seeds aqui quando for confirmado */}
           <span className="footer-credits">Software House do Oxygeni Hub</span>

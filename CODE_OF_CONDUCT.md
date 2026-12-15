@@ -17,7 +17,7 @@ Este repositório é um espaço de trabalho em equipe e de aprendizado da Seeds 
 
 ## Como relatar
 
-Se algo acontecer, fale com a diretoria da Seeds Tecnologia pelos canais internos da EJ. Os relatos são tratados com sigilo.
+Se algo acontecer, fale com a diretoria da Seeds Tecnologia pelos canais internos da Seeds. Os relatos são tratados com sigilo.
 
 ## Consequências
 

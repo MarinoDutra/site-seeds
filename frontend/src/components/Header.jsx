@@ -170,7 +170,7 @@ export default function Header() {
               </li>
             </ul>
             <div className="mobile-drawer-footer">
-              <p className="caption">SEEDS — Empresa Júnior de Engenharia e Tecnologia</p>
+              <p className="caption">SEEDS — Software house de Engenharia e Tecnologia</p>
               <p className="caption">Universidade Ceuma · São Luís, MA — Brasil</p>
             </div>
           </div>

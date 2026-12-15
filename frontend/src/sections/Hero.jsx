@@ -15,7 +15,7 @@ export default function Hero() {
     <section className="section-hero slide-dark" id="hero">
       <div className="container hero-container">
         <div className="hero-label js-hero-label">
-          <span className="label-tag">EMPRESA JÚNIOR DE ENGENHARIA &amp; TECNOLOGIA</span>
+          <span className="label-tag">SOFTWARE HOUSE DE ENGENHARIA &amp; TECNOLOGIA</span>
           <span className="label-sep">/</span>
           <span className="label-year">EST. 2026</span>
         </div>
@@ -25,7 +25,7 @@ export default function Hero() {
         </h1>
 
         <p className="hero-subtitle js-hero-subtitle">
-          Empresa Júnior dos cursos de tecnologia da Universidade Ceuma e software house do Oxygeni Hub. Unimos computação, automações e engenharia de software para transformar desafios reais em inovação.
+          Software house dos cursos de tecnologia da Universidade Ceuma e do Oxygeni Hub. Unimos computação, automações e engenharia de software para transformar desafios reais em inovação.
         </p>
 
         <div className="hero-actions js-hero-actions">

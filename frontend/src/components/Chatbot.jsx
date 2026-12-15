@@ -30,7 +30,7 @@ export default function Chatbot() {
   const opcoes = [
     { id: 'servicos', texto: '🚀 O que a Seeds faz?' },
     { id: 'orcamento', texto: '💼 Quero um orçamento' },
-    { id: 'entrar', texto: '🎓 Quero entrar na EJ' },
+    { id: 'entrar', texto: '🎓 Quero entrar na Seeds' },
     { id: 'eventos', texto: '📅 Próximos eventos' },
   ];
 

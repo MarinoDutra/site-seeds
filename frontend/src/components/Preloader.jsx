@@ -145,7 +145,7 @@ export default function Preloader({ onFinish }) {
 
       {/* Label Base */}
       <div className="dc-loader-label" data-pos="bottom" aria-hidden="true">
-        EMPRESA JÚNIOR DE ENGENHARIA &amp; TECNOLOGIA
+        SOFTWARE HOUSE DE ENGENHARIA &amp; TECNOLOGIA
       </div>
     </div>
   );

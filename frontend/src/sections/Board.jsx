@@ -44,7 +44,7 @@ const MEMBROS = [
     linkedin: 'https://www.linkedin.com/in/aline-serra-azzolini-537547452/',
     github: 'https://github.com/Lilyxxx0202',
     instagram: '@aline_azzolini',
-    bio: 'Gestão orçamentária, planejamento de sustentabilidade financeira, precificação de propostas comerciais e controle fiscal da Empresa Júnior.',
+    bio: 'Gestão orçamentária, planejamento de sustentabilidade financeira, precificação de propostas comerciais e controle fiscal da software house.',
   },
   {
     id: 'diretoria-paulo-lobo',
@@ -57,7 +57,7 @@ const MEMBROS = [
     linkedin: 'https://www.linkedin.com/in/paulo-lobo-2b36382b2/',
     github: 'https://github.com/paulolobo7',
     instagram: '@paulolobo7',
-    bio: 'Atua na equipe de Desenvolvimento da SEEDS Tecnologia, colaborando na criação de aplicações web, integrações e soluções digitais para os projetos da Empresa Júnior.',
+    bio: 'Atua na equipe de Desenvolvimento da SEEDS Tecnologia, colaborando na criação de aplicações web, integrações e soluções digitais para os projetos da software house.',
   },
   {
     id: 'diretoria-marketing',
@@ -65,7 +65,7 @@ const MEMBROS = [
     nome: 'Beatriz Almeida Corrêa',
     cargo: 'Comercial/Marketing',
     localidade: 'São Luís, MA',
-    bio: 'Lidera a presença da marca Seeds no mercado, estratégias de branding, prospecção e aquisição de clientes, campanhas digitais e comunicação institucional dos eventos da EJ.',
+    bio: 'Lidera a presença da marca Seeds no mercado, estratégias de branding, prospecção e aquisição de clientes, campanhas digitais e comunicação institucional dos eventos da Seeds.',
   },
   {
     id: 'diretoria-secretario-1',
@@ -90,7 +90,7 @@ const MEMBROS = [
     linkedin: 'https://www.linkedin.com/in/paulo-thaylam',
     github: 'https://github.com/paulothaylam',
     instagram: '@thaylam.gc',
-    bio: 'Atua na frente de Desenvolvimento da SEEDS Tecnologia, participando da arquitetura, implementação e evolução contínua dos produtos digitais da Empresa Júnior.',
+    bio: 'Atua na frente de Desenvolvimento da SEEDS Tecnologia, participando da arquitetura, implementação e evolução contínua dos produtos digitais da software house.',
   },
   {
     id: 'diretoria-tesoureira-1',
@@ -98,7 +98,7 @@ const MEMBROS = [
     nome: 'Maria Sophia Silva Cavalcanti',
     cargo: 'Desenvolvimento',
     localidade: 'São Luís, MA',
-    bio: 'Atua na equipe de Desenvolvimento da SEEDS Tecnologia, contribuindo na construção de aplicações web, automações e soluções digitais da Empresa Júnior.',
+    bio: 'Atua na equipe de Desenvolvimento da SEEDS Tecnologia, contribuindo na construção de aplicações web, automações e soluções digitais da software house.',
   },
   {
     id: 'diretoria-tesoureiro-2',
@@ -123,7 +123,7 @@ const MEMBROS = [
     email: 'joaopedro.abreu696@gmail.com',
     linkedin: 'https://www.linkedin.com/in/joaoabreudev',
     github: 'https://github.com/joaopedro-25',
-    bio: 'Integra a área de Desenvolvimento da SEEDS Tecnologia, atuando na criação e manutenção de aplicações web e soluções digitais da Empresa Júnior.',
+    bio: 'Integra a área de Desenvolvimento da SEEDS Tecnologia, atuando na criação e manutenção de aplicações web e soluções digitais da software house.',
   },
   {
     id: 'diretoria-noah-henrique',
@@ -133,7 +133,7 @@ const MEMBROS = [
     localidade: 'São Luís, MA',
     telefone: '(98) 98521-9729',
     email: 'rissiolihenrique@gmail.com',
-    bio: 'Atua na área Comercial/Marketing da SEEDS Tecnologia, apoiando na prospecção de clientes, relacionamento comercial e divulgação das iniciativas da Empresa Júnior.',
+    bio: 'Atua na área Comercial/Marketing da SEEDS Tecnologia, apoiando na prospecção de clientes, relacionamento comercial e divulgação das iniciativas da software house.',
   },
 ];
 

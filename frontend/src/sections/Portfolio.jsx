@@ -35,7 +35,7 @@ export default function Portfolio() {
             Alguns de nossos projetos.
           </h2>
           <p className="section-lead">
-            Projetos desafiadores entregues e conquistas que marcam a trajetória da nossa Empresa Júnior.
+            Projetos desafiadores entregues e conquistas que marcam a trajetória da nossa software house.
           </p>
         </header>
 

@@ -1,6 +1,6 @@
 /**
  * AboutUs — Seção Quem Somos (fundo roxo escuro em degradê, igual ao Portfólio — estilos em style.css, seção #quem-somos)
- * Apresentação institucional da EJ e foto da equipe
+ * Apresentação institucional da Seeds e foto da equipe
  */
 import React from 'react';
 import SmartImage from '../components/SmartImage';
@@ -25,7 +25,7 @@ export default function AboutUs() {
             A software house do Oxygeni Hub na Universidade Ceuma.
           </h2>
           <p className="section-lead">
-            A Seeds Tecnologia é a Empresa Júnior formada por estudantes dos 4 cursos de computação e tecnologia da Universidade Ceuma, entregando soluções reais com responsabilidade profissional.
+            A Seeds Tecnologia é a software house formada por estudantes dos 4 cursos de computação e tecnologia da Universidade Ceuma, entregando soluções reais com responsabilidade profissional.
           </p>
         </header>
 

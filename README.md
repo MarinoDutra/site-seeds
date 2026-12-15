@@ -1,6 +1,6 @@
 # site-seeds
 
-Site da Seeds Tecnologia, Empresa Júnior de tecnologia da Universidade Ceuma.
+Site da Seeds Tecnologia, software house de tecnologia da Universidade Ceuma.
 
 [![CI](https://github.com/MarinoDutra/site-seeds/actions/workflows/ci.yml/badge.svg)](https://github.com/MarinoDutra/site-seeds/actions/workflows/ci.yml)
 
