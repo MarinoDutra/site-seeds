@@ -17,33 +17,38 @@ jobs:
     name: verificar
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
     steps:
       - uses: actions/checkout@v7
 
       - name: Projeto ainda não criado
-        if: hashFiles('package.json') == ''
-        run: echo "Ainda não há package.json na raiz. Nada para verificar por enquanto."
+        if: hashFiles('frontend/package.json') == ''
+        working-directory: .
+        run: echo "Ainda não há frontend/package.json. Nada para verificar por enquanto."
 
-      # Os passos abaixo rodam sozinhos quando o projeto (package.json + package-lock.json) existir na raiz.
+      # Os passos abaixo rodam dentro de frontend/, onde ficam package.json e package-lock.json.
       - name: Configurar Node.js
-        if: hashFiles('package.json') != ''
+        if: hashFiles('frontend/package.json') != ''
         uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: npm
+          cache-dependency-path: frontend/package-lock.json
 
       - name: Instalar dependências
-        if: hashFiles('package.json') != ''
+        if: hashFiles('frontend/package.json') != ''
         run: npm ci
 
       - name: Lint
-        if: hashFiles('package.json') != ''
+        if: hashFiles('frontend/package.json') != ''
         run: npm run lint --if-present
 
       - name: Testes
-        if: hashFiles('package.json') != ''
+        if: hashFiles('frontend/package.json') != ''
         run: npm run test --if-present
 
       - name: Build
-        if: hashFiles('package.json') != ''
+        if: hashFiles('frontend/package.json') != ''
         run: npm run build --if-present

@@ -108,7 +108,7 @@ O passo a passo para contribuir (branches, commits e Pull Requests) está no [gu
 
 - A `main` é protegida: as mudanças entram só por Pull Request, com 1 aprovação e o CI passando.
 - O merge é feito por squash, e a branch é apagada depois do merge.
-- O CI roda lint, testes e build sozinho assim que existir um `package.json` na raiz do repositório.
+- O CI roda lint, testes e build dentro da pasta `frontend/`, onde ficam o `package.json` e o `package-lock.json` (lint e testes só rodam se o script existir).
 
 ## Licença
 
